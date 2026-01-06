@@ -13,7 +13,7 @@ services:
       - h2-data:/opt/h2-data
 
   app:
-    build: .
+    build: doctor-file-processor
     container_name: spring-app
     depends_on:
       - h2
